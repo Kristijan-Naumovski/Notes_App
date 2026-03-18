@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="notes-container">
+        <input type="text" id="input" placeholder="Type a note and press Enter...">
+        <div id="notes"></div>
+    </div>
+
+    <dialog id="editModal">
+        <div class="modal-content">
+            <h2>Edit Note</h2>
+            <textarea id="modalInput" placeholder="Edit your note..."></textarea>
+            <div class="modal-actions">
+                <button id="saveEdit" class="btn-save">Save</button>
+                <button id="cancelEdit" class="btn-cancel">Cancel</button>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>
